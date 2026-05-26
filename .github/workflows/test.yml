@@ -1,0 +1,16 @@
+name: Test Lint
+on: push
+jobs:
+    lintteste:
+        runs-on: ubuntu latest
+        steps:
+            - name: Get Code
+              uses: actions/checkout@v3
+            - name: List Lint
+              run: npm lint
+            - name: Build
+              run: npm build
+            - name: Test
+              run: npm test
+
+
